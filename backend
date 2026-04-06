@@ -1,0 +1,4 @@
+app.post("/study", async (req, res) => {
+  const { userId, date, duration } = req.body;
+  // DB에 저장
+});
